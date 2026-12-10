@@ -1,0 +1,36 @@
+{
+  "dataset": "nexora-csv-sql-reference-v1",
+  "source_files": [
+    "data/raw/dim_customers.csv",
+    "data/raw/dim_products.csv",
+    "data/raw/fact_sales.csv"
+  ],
+  "note": "Expected values are independently derived from the supplied CSV exports. They are not asserted as live PostgreSQL results until the database can be queried in the same environment.",
+  "cases": [
+    {
+      "id": "total-revenue",
+      "query": "What is the total revenue?",
+      "expected": {"revenue": 29356250}
+    },
+    {
+      "id": "total-units",
+      "query": "How many units were sold?",
+      "expected": {"units_sold": 60423}
+    },
+    {
+      "id": "distinct-orders",
+      "query": "How many distinct orders are in the sales data?",
+      "expected": {"orders": 27659}
+    },
+    {
+      "id": "lowest-product-revenue",
+      "query": "Which product generated the lowest total sales amount?",
+      "expected": {
+        "product_key": 279,
+        "product_number": "SO-R809-L",
+        "product_name": "Racing Socks- L",
+        "total_sales": 2430
+      }
+    }
+  ]
+}

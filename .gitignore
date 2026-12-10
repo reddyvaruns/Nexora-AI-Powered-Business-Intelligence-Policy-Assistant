@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/processed/
+data/uploaded_documents/
+data/generated_reports/
+data/*.pdf
+outputs/
+index_store/

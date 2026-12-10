@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Revenue",
+    "description": "Total sales value recorded on sales fact rows.",
+    "synonyms": ["sales revenue", "turnover", "sales amount"],
+    "sql": "SUM(sales_amount)",
+    "notes": "Uses all rows in fact_sales; the supplied dataset has no order-status field."
+  },
+  {
+    "name": "Units sold",
+    "description": "Total units represented by the sales fact rows.",
+    "synonyms": ["quantity sold", "units", "volume sold"],
+    "sql": "SUM(quantity)"
+  },
+  {
+    "name": "Orders",
+    "description": "Distinct order numbers in the sales fact table.",
+    "synonyms": ["order count", "number of orders", "transactions"],
+    "sql": "COUNT(DISTINCT order_number)"
+  },
+  {
+    "name": "Average order value",
+    "description": "Revenue divided by the number of distinct orders.",
+    "synonyms": ["AOV", "average basket value"],
+    "sql": "SUM(sales_amount)::numeric / NULLIF(COUNT(DISTINCT order_number), 0)"
+  }
+]

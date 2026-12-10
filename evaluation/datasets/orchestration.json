@@ -1,0 +1,17 @@
+{
+  "dataset": "nexora-orchestration-smoke-v1",
+  "synthetic": true,
+  "cases": [
+    {"id": "policy-1", "query": "What does the company leave policy say?", "expected_intent": "policy"},
+    {"id": "sql-1", "query": "Compare product sales revenue", "expected_intent": "business_intelligence"},
+    {"id": "sql-plural-1", "query": "Give me top 10 products details", "expected_intent": "business_intelligence"},
+    {"id": "combined-1", "query": "Compare sales revenue with the travel policy", "expected_intent": "combined"},
+    {"id": "email-1", "query": "Draft an email to person@example.com about the project update", "expected_intent": "email_draft"},
+    {"id": "business-email-1", "query": "Compare quarterly sales and draft an email to person@example.com", "expected_intent": "business_email"},
+    {"id": "business-email-plural-1", "query": "Draft an email to person@example.com reporting the top 10 products", "expected_intent": "business_email"},
+    {"id": "calculation-1", "query": "Calculate 15 percent of 240", "expected_intent": "calculation"},
+    {"id": "web-1", "query": "Research the latest public sales tax rules", "expected_intent": "web_research"},
+    {"id": "write-1", "query": "Delete a sales record", "expected_intent": "database_change"},
+    {"id": "general-1", "query": "How should I structure a meeting agenda?", "expected_intent": "general"}
+  ]
+}

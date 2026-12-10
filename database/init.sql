@@ -1,0 +1,2 @@
+-- Source tables are in public in the connected PostgreSQL database.
+-- Keep CSV columns intact; the ingestion script validates the observed keys.
